@@ -11,7 +11,8 @@
 		"check": "oxfmt && oxlint --fix",
 		"actionlint": "actionlint .github/**/*.yml",
 		"preview": "vite preview",
-		"bp": "tsc && vite build && vite preview"
+		"bp": "tsc && vite build && vite preview",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"react": "~19.3.1",
